@@ -48,8 +48,8 @@ MacAthena takes advantage of several other software packages that are required t
 ### Installing MacAthena
 To install MacAthena, first run:
 
-        **cd /sw/fink/dists**
-        **sudo svn co https://macathena.mit.edu/svn/trunk/fink/ macathena**
+        cd /sw/fink/dists
+        sudo svn co https://macathena.mit.edu/svn/trunk/fink/ macathena
 
 You'll get a warning about the SSL certificate. If you'd like, you can verify it against the fingerprint on [a secure page](https://macathena.mit.edu/wiki/install): `82:0e:5f:b7:87:13:dd:b5:27:f2:fa:41:04:bc:25:cb:3c:2b:4b:b2`
 
@@ -60,20 +60,20 @@ Next, edit `/sw/etc/fink.conf` with whatever text editor you prefer, and edit th
 ### Installing the Packages
 Once you've setup the MacAthena trees in Fink, you can install the MacAthena software:
 
-        **fink index**
-        **fink install macathena-standard**
+        fink index
+        fink install macathena-standard
 
 Finally, please subscribe to our announcement list, so that we can send updates about new development:
 
-        **blanche macathena-announce -a $USER**
+        blanche macathena-announce -a $USER
 
 ### Updating MacAthena
 MacAthena is under active development, and new changes to the packages are released frequently. To access these new changes, run the command:
 
-        **macathena-update**
+        macathena-update
 
 which is installed by both `macathena-standard` and `macathena-basic`. Once that finishes, run
 
-        **fink update-all**
+        fink update-all
 
 to update the packages to their latest versions.
