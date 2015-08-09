@@ -1,4 +1,3 @@
-# MacAthena
 ## Welcome to MacAthena
  The MacAthena project is working to bring the functionality of the [Athena system](http://web.mit.edu/is/topics/athena/) to your [Mac OS X](http://www.apple.com/macosx/) Tiger, Leopard, Snow Leopard, or Lion machine.
 
